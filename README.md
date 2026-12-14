@@ -51,6 +51,18 @@ A responsive productivity and analytics platform tailored for **UPSC, JEE, GATE,
 
 ---
 
+### 3. [JobConnect – Job & Internship Portal](https://github.com/Sanjaykumars1722/BUILD-JOBCONNECT-WEB-APPLICATION)
+
+> **Stack:** `HTML5` · `CSS3` · `JavaScript (ES6+)` · `Fetch API` · `Node.js` · `Express.js` · `REST API` · `JSON Storage`
+
+A responsive full-stack **Job & Internship Portal** connecting candidates and recruiters through real-time search, multi-criteria filtering, and validated application workflows.
+
+- **Dynamic Discovery & Filtering**: Live keyword search, location, job type (`Full-Time`, `Internship`, `Part-Time`, `Contract`), experience level, and sort filters synchronized with URL query parameters.
+- **RESTful Backend & Persistence**: Node.js + Express.js API (`/api/jobs`, `/api/applications`, `/api/stats`, `/api/contact`) with JSON storage, loading/empty/error states, and `409` duplicate-application prevention.
+- **End-to-End Application & Posting Flows**: Interactive job details modals, client/server-validated candidate applications, and recruiter job publishing across desktop, tablet, and mobile viewports.
+
+---
+
 ## Tech Stack
 
 | Domain | Technologies |
@@ -66,6 +78,6 @@ A responsive productivity and analytics platform tailored for **UPSC, JEE, GATE,
 
 <div align="center">
 
-**[View All Repositories](https://github.com/Sanjaykumars1722?tab=repositories)** · **[AskDocs AI](https://github.com/Sanjaykumars1722/AskDocs-AI-Powered-Document-Intelligence)** · **[Competitive Exam Tracker](https://github.com/Sanjaykumars1722/Competitive-Exam-Tracker)**
+**[View All Repositories](https://github.com/Sanjaykumars1722?tab=repositories)** · **[AskDocs AI](https://github.com/Sanjaykumars1722/AskDocs-AI-Powered-Document-Intelligence)** · **[Competitive Exam Tracker](https://github.com/Sanjaykumars1722/Competitive-Exam-Tracker)** · **[JobConnect](https://github.com/Sanjaykumars1722/BUILD-JOBCONNECT-WEB-APPLICATION)**
 
 </div>
